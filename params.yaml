@@ -1,0 +1,21 @@
+scenarios:
+  - age: 35
+    bmi: 28.0
+    children: 2
+    sex: "male"
+    smoker: "yes"
+    region: "southeast"
+
+  - age: 42
+    bmi: 24.5
+    children: 0
+    sex: "female"
+    smoker: "no"
+    region: "northwest"
+
+  - age: 29
+    bmi: 31.2
+    children: 1
+    sex: "male"
+    smoker: "no"
+    region: "northeast"

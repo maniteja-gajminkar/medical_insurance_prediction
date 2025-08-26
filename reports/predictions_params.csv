@@ -1,0 +1,4 @@
+age,bmi,children,sex,smoker,region,predicted_charges
+35,28.0,2,male,yes,southeast,19836.914610499993
+42,24.5,0,female,no,northwest,6695.1095735666695
+29,31.2,1,male,no,northeast,4492.308051566666
